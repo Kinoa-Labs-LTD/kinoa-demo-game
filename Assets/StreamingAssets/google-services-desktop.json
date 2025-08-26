@@ -1,0 +1,36 @@
+{
+  "project_info": {
+    "project_number": "214077941723",
+    "project_id": "kinoa-puzzle-game",
+    "storage_bucket": "kinoa-puzzle-game.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214077941723:ios:8f5eb67379b2ca8f6969fe",
+        "android_client_info": {
+          "package_name": "com.kinoa.sdkdemo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "214077941723-dqc6ue5aegvbdhoe68hihe44dliavj1e.apps.googleusercontent.com"
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQx5mIn931CcfWZT4IcbjA88hmpdfneCQ"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 0
+        },
+        "appinvite_service": {
+          "status": 1
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

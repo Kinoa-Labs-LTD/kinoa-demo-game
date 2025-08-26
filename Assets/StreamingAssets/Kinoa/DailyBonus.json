@@ -1,0 +1,21 @@
+{
+  "data": [],
+  "request": {
+    "getDefault": false,
+    "key": "DailyBonus",
+    "version": "1"
+  },
+  "status": "OK",
+  "configurationName": "All Players Configuration 2",
+  "filters": {},
+  "audiences": {
+    "PC = 1": false,
+    "DSI 7\u002B": true,
+    "All testers": true,
+    "KinderAudi": false
+  },
+  "userLists": {},
+  "startTime": 1710496862000,
+  "endTime": null,
+  "checksum": "5dd97594c3def03756451e6408954491"
+}

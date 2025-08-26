@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id,@string/default_android_client_id,@string/default_web_client_id">
+  <string name="gcm_defaultSenderId" translatable="false">214077941723</string>
+  <string name="google_storage_bucket" translatable="false">kinoa-puzzle-game.appspot.com</string>
+  <string name="project_id" translatable="false">kinoa-puzzle-game</string>
+  <string name="google_api_key" translatable="false">AIzaSyA_JM8mKwcD3wco9wupunbwuAHRNX8Qo-o</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyA_JM8mKwcD3wco9wupunbwuAHRNX8Qo-o</string>
+  <string name="google_app_id" translatable="false">1:214077941723:android:1964ae0cd7bb096b6969fe</string>
+  <string name="default_android_client_id" translatable="false">214077941723-ml4fjgrbm0nupgqvnt4bivmd2o7brh4f.apps.googleusercontent.com</string>
+  <string name="default_web_client_id" translatable="false">214077941723-f7ekmq8c6dramhsdu5luj7em2e1gjg5m.apps.googleusercontent.com</string>
+</resources>

@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" package="com.kinoa.sdkdemo" android:versionCode="1" android:versionName="1.0">
+  <application android:label="@string/app_name" android:icon="@drawable/app_icon">
+    <!-- The MessagingUnityPlayerActivity is a class that extends
+         UnityPlayerActivity to work around a known issue when receiving
+         notification data payloads in the background. -->
+    <activity android:name="com.unity3d.player.UnityPlayerActivity" android:theme="@style/UnityThemeSelector">
+	  <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+      <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
+    </activity>
+    <service android:name="com.google.firebase.messaging.MessageForwardingService" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="false"></service>
+	<service android:name="com.google.firebase.messaging.cpp.ListenerService" android:exported="true" android:enabled="false" tools:node="replace" />
+	<service android:name="com.kinoa.android.plugins.KinoaListenerService" android:exported="false">
+		<intent-filter>
+			<action android:name="com.google.firebase.MESSAGING_EVENT" />
+		</intent-filter>
+	</service>
+	<meta-data
+		android:name="com.kinoa.android.kinoanotificationmanager.main_activity_class_name"
+		android:value="com.unity3d.player.UnityPlayerActivity" />
+	<meta-data
+		android:name="com.kinoa.android.kinoanotificationmanager.notification_icon"
+		android:resource="@drawable/notification_icon" />
+	<meta-data
+		android:name="com.kinoa.android.kinoanotificationmanager.notification_sound"
+		android:resource="@raw/default_sound" />
+	<meta-data
+		android:name="com.kinoa.android.kinoanotificationmanager.notification_channel_id"
+		android:value="DefaultChannelId" /> 		
+		
+  </application>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+</manifest>

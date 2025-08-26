@@ -1,0 +1,18 @@
+{
+  "data": [],
+  "request": {
+    "getDefault": false,
+    "key": "WheelOfFortune",
+    "version": "1"
+  },
+  "status": "OK",
+  "configurationName": "All Players Configuration",
+  "filters": {},
+  "audiences": {
+    "All players": true
+  },
+  "userLists": {},
+  "startTime": 1694694682000,
+  "endTime": null,
+  "checksum": "5dd97594c3def03756451e6408954491"
+}
