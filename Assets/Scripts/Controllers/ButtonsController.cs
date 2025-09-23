@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Core.Services;
 using Kinoa.Data.Messaging.InApp;
 using Kinoa.Data.State;
 using UnityEngine;
@@ -13,9 +14,7 @@ public class ButtonsController : MonoBehaviour
     {
         logoSubTitle.text = Kinoa.SDK.Version;
 
-        KinoaSyncGameEventsService<CustomPlayerState>.Instance.ShowNotification += OnShowNotification;
-        // Use commented overload with KinoaGameControllerWithPlayerStateAsDictionary sample.
-        // KinoaSyncGameEventsService<PlayerStateDictionary>.Instance.ShowNotification += OnShowNotification;
+        KinoaUiService.Instance.ShowNotification += OnShowNotification;
         KinoaMessagingService.Instance.LogNotifications += OnLogNotifications;
     }
 
@@ -43,9 +42,7 @@ public class ButtonsController : MonoBehaviour
             { "customBoolParam", true },
             { "customStringParam", "customValue" },
         };
-        KinoaGameEventsService<CustomPlayerState>.Instance.SendLevelUpEvent(customParametersForEvent);
-        // Use commented overload with KinoaGameControllerWithPlayerStateAsDictionary sample.
-        // KinoaGameEventsService<PlayerStateDictionary>.Instance.SendLevelUpEvent(customParametersForEvent);
+        KinoaGameEventsService.Instance.SendLevelUpEvent(customParametersForEvent);
     }
     
     public async void OnSyncLevelUpBtn()
@@ -56,21 +53,17 @@ public class ButtonsController : MonoBehaviour
             { "customBoolParam", true },
             { "customStringParam", "customValue" },
         };
-        await KinoaSyncGameEventsService<CustomPlayerState>.Instance.SendLevelUpEventAsync(customParametersForEvent);
+        await KinoaSyncGameEventsService.Instance.SendLevelUpEventAsync(customParametersForEvent);
     }
     
     public void OnPaymentBtn()
     {
-        KinoaGameEventsService<CustomPlayerState>.Instance.SendPaymentEvent("custom_product_id", 9.99m, "USD");
-        // Use commented overload with KinoaGameControllerWithPlayerStateAsDictionary sample.
-        // KinoaGameEventsService<PlayerStateDictionary>.Instance.SendPaymentEvent("custom_product_id", 9.99m, "USD");
+        KinoaGameEventsService.Instance.SendPaymentEvent("custom_product_id", 9.99m, "USD");
     }
     
     public async void OnSyncPaymentBtn()
     {
-        await KinoaSyncGameEventsService<CustomPlayerState>.Instance.SendPaymentEventAsync("custom_product_id", 9.99m, "USD");
-        // Use commented overload with KinoaGameControllerWithPlayerStateAsDictionary sample.
-        // await KinoaSyncGameEventsService<PlayerStateDictionary>.Instance.SendPaymentEventAsync("custom_product_id", 9.99m, "USD");
+        await KinoaSyncGameEventsService.Instance.SendPaymentEventAsync("custom_product_id", 9.99m, "USD");
     }
     
     public void OnCustomBtn()
@@ -81,9 +74,7 @@ public class ButtonsController : MonoBehaviour
             { "customBoolParam", true },
             { "customStringParam", "customValue" },
         };
-        KinoaGameEventsService<CustomPlayerState>.Instance.SendCustomEvent("back_to_lobby", customParametersForEvent);
-        // Use commented overload with KinoaGameControllerWithPlayerStateAsDictionary sample.
-        // KinoaGameEventsService<PlayerStateDictionary>.Instance.SendCustomEvent("back_to_lobby", customParametersForEvent);
+        KinoaGameEventsService.Instance.SendCustomEvent("back_to_lobby", customParametersForEvent);
     }
     
     public async void OnSyncCustomBtn()
@@ -94,9 +85,7 @@ public class ButtonsController : MonoBehaviour
             { "customBoolParam", true },
             { "customStringParam", "customValue" },
         };
-        await KinoaSyncGameEventsService<CustomPlayerState>.Instance.SendCustomEventAsync("back_to_lobby", customParametersForEvent);
-        // Use commented overload with KinoaGameControllerWithPlayerStateAsDictionary sample.
-        // await KinoaSyncGameEventsService<PlayerStateDictionary>.Instance.SendCustomEventAsync("back_to_lobby", customParametersForEvent);
+        await KinoaSyncGameEventsService.Instance.SendCustomEventAsync("back_to_lobby", customParametersForEvent);
     }
     
     public void OnCustom2Btn()
@@ -107,9 +96,7 @@ public class ButtonsController : MonoBehaviour
             { "customBoolParam", true },
             { "customStringParam", "customValue" },
         };
-        KinoaGameEventsService<CustomPlayerState>.Instance.SendCustomEvent("custom_game_event", customParametersForEvent);
-        // Use commented overload with KinoaGameControllerWithPlayerStateAsDictionary sample.
-        // KinoaGameEventsService<PlayerStateDictionary>.Instance.SendCustomEvent("custom_game_event", customParametersForEvent);
+        KinoaGameEventsService.Instance.SendCustomEvent("custom_game_event", customParametersForEvent);
     }
     
     public async void OnSyncCustom2Btn()
@@ -120,9 +107,7 @@ public class ButtonsController : MonoBehaviour
             { "customBoolParam", true },
             { "customStringParam", "customValue" },
         };
-        await KinoaSyncGameEventsService<CustomPlayerState>.Instance.SendCustomEventAsync("custom_game_event", customParametersForEvent);
-        // Use commented overload with KinoaGameControllerWithPlayerStateAsDictionary sample.
-        // await KinoaSyncGameEventsService<PlayerStateDictionary>.Instance.SendCustomEventAsync("custom_game_event", customParametersForEvent);
+        await KinoaSyncGameEventsService.Instance.SendCustomEventAsync("custom_game_event", customParametersForEvent);
     }
 
     public void OnGetInboxBtn()
